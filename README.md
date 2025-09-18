@@ -27,6 +27,17 @@ This folder contains screenshots related to Assignment 2.
 ### Dynamo DB After Put Operation
 ![Screenshot 2025-09-17 231908](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20231908.png)
 
+### Reflection
+
+1.Faced issues with Lambda event payload not having httpMethod → learned the need for Lambda Proxy Integration in API Gateway.
+2.Got AccessDeniedException from DynamoDB → fixed by attaching the right IAM role/policy.
+3.Learned how partition keys (student_id) make DynamoDB queries efficient.
+4.Tested CRUD operations through Postman, which helped me see how API Gateway, Lambda, and DynamoDB connect.
+
+Overall, gained practical experience in setting up a serverless application and handling common AWS errors.
+Takeaway: This project showed me how powerful AWS Lambda and DynamoDB are together for building scalable, serverless applications without managing servers or complex infrastructure.
+
+
 
 
 
