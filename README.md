@@ -1,22 +1,33 @@
 # Assignment 1 - Screenshots
 
-This folder contains screenshots related to Assignment 1.
+This folder contains screenshots related to Assignment 2.
 
 ---
 
 ## Screenshots
 
-### Screenshot 1
-![Screenshot 2025-09-10 191954](https://github.com/AniketSarrin/CMPE_272_Assignement_1/blob/main/pics/Screenshot%202025-09-10%20191954.png)
+### POST Operation
+![Screenshot 2025-09-17 225758](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20225758.png)
 
-### Screenshot 2
-![Screenshot 2025-09-10 192022](https://github.com/AniketSarrin/CMPE_272_Assignement_1/blob/main/pics/Screenshot%202025-09-10%20192022.png)
+### Dynamo DB After Making Entries
+![Screenshot 2025-09-17 225732](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20225732.png)
 
-### Screenshot 3
-![Screenshot 2025-09-10 192048](https://github.com/AniketSarrin/CMPE_272_Assignement_1/blob/main/pics/Screenshot%202025-09-10%20192048.png)
+### GET Operation
+![Screenshot 2025-09-17 225847](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20225847.png)
 
-### Screenshot 4
-![Screenshot 2025-09-10 192110](https://github.com/AniketSarrin/CMPE_272_Assignement_1/blob/main/pics/Screenshot%202025-09-10%20192110.png)
+### DELETE Operation
+![Screenshot 2025-09-17 231621](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20231621.png)
 
-### Screenshot 5
-![Screenshot 2025-09-10 192134](https://github.com/AniketSarrin/CMPE_272_Assignement_1/blob/main/pics/Screenshot%202025-09-10%20192134.png)
+### Dynamo DB After Delete Operation
+![Screenshot 2025-09-17 231650](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20231650.png)
+
+### PUT Operation
+![Screenshot 2025-09-17 231851](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20231851.png)
+
+### Dynamo DB After Put Operation
+![Screenshot 2025-09-17 231908](https://github.com/AniketSarrin/CMPE_272_Assignement_2/blob/main/pics/Screenshot%202025-09-17%20231908.png)
+
+
+
+
+
