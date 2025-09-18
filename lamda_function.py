@@ -17,16 +17,16 @@ def lambda_handler(event, context):
 
     elif event['httpMethod'] == 'GET':
         # Fetch student record by student_id
-        student_id = event['queryStringParameters']['student_id']
+        student_id = event['queryStringParameters']['student_id'] if event['queryStringParameters'] else None
         response = table.get_item(Key={'student_id': student_id})
         return {
             'statusCode': 200,
-            'body': json.dumps(response['Item'])
+            'body': json.dumps(response.get('Item', {}))
         }
 
     elif event['httpMethod'] == 'PUT':
         # Update student record
-        student_id = event['pathParameters']['student_id']
+        student_id = event['queryStringParameters']['student_id']
         update_data = json.loads(event['body'])
         
         # Update the record
@@ -38,7 +38,7 @@ def lambda_handler(event, context):
 
     elif event['httpMethod'] == 'DELETE':
         # Delete student record
-        student_id = event['pathParameters']['student_id']
+        student_id = event['queryStringParameters']['student_id']
         table.delete_item(Key={'student_id': student_id})
         return {
             'statusCode': 200,
